@@ -1,3 +1,7 @@
+
+![kingdom](https://github.com/user-attachments/assets/6db50a12-4149-4aad-98a8-d71fcda7d5d6)
+
+
 ## Welcome to the TB-K110 wiki!
 
 So you're new to Total Battle Kingdom 110 (K110) and you're wondering where to start?! Probably, the following:
