@@ -13,6 +13,6 @@ And Enjoy the game!
 Additional useful information
 * [Hall of Honor](https://github.com/NyxDarkher/TB-K110/wiki/Hall-of-Honor)
 * [The Strike Force](https://github.com/NyxDarkher/TB-K110/wiki/The-Strike-Force)
-* [History of Kings of K110](https://github.com/NyxDarkher/K151ROE/wiki/History-of-Kings-of-K151)
-* [List of Outlaws K110](https://github.com/NyxDarkher/K151ROE/wiki/List-of-Outlaws)
+* [History of Kings of K110](https://github.com/NyxDarkher/TB-K110/wiki/History-of-Kings-of-K110)
+
 
