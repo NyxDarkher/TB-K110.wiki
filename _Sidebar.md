@@ -1,6 +1,7 @@
 **The Last Crash of the Throne (CoT)**
 
-![CoT](https://github.com/user-attachments/assets/98a2edf3-ba5d-4667-905e-c78fa8520783)
+![COT-womanII](https://github.com/user-attachments/assets/18a321e4-f6ea-4209-8b66-f4c48e31abee)
+
 
 > **Start of CoT**: May 01, 2025, at Reset Time
 
