@@ -7,3 +7,12 @@ So you're new to Total Battle Kingdom 110 (K110) and you're wondering where to s
 3. Join [Official Chat Channels of K110](https://github.com/NyxDarkher/TB-K110/wiki/Official-Chat-Channels-of-K110); 
 
 And Enjoy the game!
+
+## You can find out about each of these and more on this Wiki.
+
+Additional useful information
+* Hall of Honor
+* Strike Force
+* [History of Kings of K110](https://github.com/NyxDarkher/K151ROE/wiki/History-of-Kings-of-K151)
+* [List of Outlaws K110](https://github.com/NyxDarkher/K151ROE/wiki/List-of-Outlaws)
+
