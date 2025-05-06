@@ -2,7 +2,7 @@
 
 So you're new to Total Battle Kingdom 110 (K110) and you're wondering where to start?! Probably, the following:
 
-1. Get familiar with the [K151 Rules of Engagement (RoE)](https://github.com/NyxDarkher/K151ROE/wiki/K151-Rules-of-Engagement-(RoE));
+1. Get familiar with the [K151 Rules of Engagement (RoE)](https://github.com/NyxDarkher/TB-K110/wiki/K110-Rules-of-Engagement-(RoE));
 2. Find yourself a good, active clan;
 3. Join [Official Chat Channels of K151](https://github.com/NyxDarkher/K151ROE/wiki/Official-Chat-Channels-of-K151); 
 
